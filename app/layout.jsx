@@ -7,7 +7,6 @@ import CartLink from './components/CartLink';
 import FloatingCart from './components/FloatingCart';
 
 export const metadata = {
-  metadataBase: new URL('http://localhost:3000'), // Change to actual production URL later
   title: 'Lyceum Roastery | Premium Coffee Beans',
   description: 'Lyceum Roastery offers premium packaged coffee beans. Explore our curated selection of high-quality coffee roasted to perfection in Malang, Indonesia.',
   keywords: ['kopi', 'roastery', 'malang', 'coffee beans', 'premium coffee', 'arabica', 'robusta', 'espresso', 'lyceum roastery'],
